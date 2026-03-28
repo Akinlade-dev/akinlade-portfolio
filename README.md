@@ -8,7 +8,7 @@ Personal portfolio website showcasing my software engineering skills and project
 - GitHub Pages
 
 ## Live Demo
-[https://akinlade-dev.github.io/akinlade-portfolio](https://akinlade-dev.github.io/akinlade-portfolio)
+[https://akinlade-dev.github.io/portfolio](https://akinlade-dev.github.io/portfolio)
 
 ## Features
 - Responsive design
