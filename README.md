@@ -17,5 +17,5 @@ Personal portfolio website showcasing my software engineering skills and project
 - Contact information
 
 ## How to Run
-1. Clone: `git clone https://github.com/akinlade-dev/akinlade-portfolio.git`
+1. Clone: `git clone https://github.com/akinlade-dev/portfolio.git`
 2. Open `index.html` in browser
